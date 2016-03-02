@@ -47,8 +47,8 @@ Ezt az osztály használjuk az eszköz fényképezőjének bekapcsolására és 
 Ez az osztály lesz a felelős az adatbázis és az adatbázis-kapcsolat létrehozásáért és az adatbázis-műveletek végrehajtásáért.
 
 ##Felhasználói esetek
-
+![UseCase diagram](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/Usecasediagram1.png)
 
 ##Képernyő drótváz terv
-A főképernyő drótváz terve. Innen elérhető a kamera modul elindítása, a készített képek listázása és szűrése.
+A főképernyő drótváz terve. Innen elérhető a kamera modul elindítása, a készített képek listázása és szűrése.  
 ![wireframe](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/gallery_screen.PNG)
