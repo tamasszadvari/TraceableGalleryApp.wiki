@@ -25,9 +25,28 @@ A rendszer MVVM architektúrában fog megvalósulni. A Modellben (Model) találj
 a Nézetben (View) a grafikus felület kerül megvalósításra, a Nézetmodellben (ViewModel) pedig a modellben lévő változásokat fogjuk nyomon követni. Mivel az alkalmazás a Xamarin.Forms csomag felhasználásával készül, ezért kereszt-platform formában kerül megvalósításra a Model, a Nézet és a Nézetmodell is. Ezáltal a megírt kód több platformon is újra felhasználhatóvá válik.
 
 ##Tervezett funkcionalitás
-
+Az alkalmazásban a következő funkciók lesznek elérhetőek:
+- Fénykép készítése
+- Fénykép mentése GPS pozícióval (amennyiben a felhasználó engedélyezte)
+- Címke hozzáadása fényképhez
+- Készített fényképek böngészése
+- Készített fényképek közötti keresés címke alapján
+- Készített fényképek közötti keresés térbeli pozíció alapján (kezdőpont és sugár megadásával)
 
 ##Tervezett osztályok
+A következő osztályokra lesz szükség a megvalósításhoz:
+- App osztály
+    Ez az osztály fogja betölteni a kezdő oldalt és a szükséges szolgáltatásokat.
+- Gallery osztály
+    Ez az osztály lesz a felelős a tárolt képek megjelenítéséért. Modell, Nézet és Nézetmodell is szükséges.
+    Ellátja a képek listázásának, szűrésének és az egyes képek betöltésének feladatát.
+- Camera osztály
+    Ezt az osztály használjuk az eszköz fényképezőjének bekapcsolására és a szolgáltatás használatához. Modell, Nézet és Nézetmodell is szükséges.
+    Gondoskodik a képek készítéséről és adatbázisba mentéséről.
+- DatabaseService osztály
+    Ez az osztály lesz a felelős az adatbázis és az adatbázis-kapcsolat létrehozásáért és az adatbázis-műveletek végrehajtásáért.
+- 
 
-##Képernyőterv drótváz
+##Képernyő drótváz terv
+A főképernyő drótváz terve. Innen elérhető a kamera modul elindítása, a készített képek listázása és szűrése.
 ![wireframe](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/gallery_screen.PNG)
