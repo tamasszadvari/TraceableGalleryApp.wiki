@@ -51,4 +51,7 @@ Ez az osztály lesz a felelős az adatbázis és az adatbázis-kapcsolat létreh
 
 ##Képernyő drótváz terv
 A főképernyő drótváz terve. Innen elérhető a kamera modul elindítása, a készített képek listázása és szűrése.  
-![wireframe](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/gallery_screen.PNG)
+![wireframe](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/gallery_screen.PNG)  
+  
+Egy kiválasztott kép megjelenítésének drótváz terve. Itt látszódnak a képhez adott címkék, illetve új címkét tudunk hozzáadni a képhez.  
+![wireframe2](https://github.com/tamasszadvari/TraceableGalleryApp/blob/master/wireframe2.PNG)
