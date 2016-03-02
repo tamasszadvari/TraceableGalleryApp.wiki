@@ -45,7 +45,9 @@ Ezt az osztály használjuk az eszköz fényképezőjének bekapcsolására és 
     Gondoskodik a képek készítéséről és adatbázisba mentéséről.
 - **DatabaseService** osztály  
 Ez az osztály lesz a felelős az adatbázis és az adatbázis-kapcsolat létrehozásáért és az adatbázis-műveletek végrehajtásáért.
-- 
+
+##Felhasználói esetek
+
 
 ##Képernyő drótváz terv
 A főképernyő drótváz terve. Innen elérhető a kamera modul elindítása, a készített képek listázása és szűrése.
