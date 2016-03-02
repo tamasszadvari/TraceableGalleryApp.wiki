@@ -30,4 +30,4 @@ a Nézetben (View) a grafikus felület kerül megvalósításra, a Nézetmodellb
 ##Tervezett osztályok
 
 ##Képernyőterv drótváz
-![wireframe](https://drive.google.com/open?id=0Bw0plKwP1A_SMXdhdTBUQ3BiTms)
+![wireframe](https://drive.google.com/file/d/0Bw0plKwP1A_SMXdhdTBUQ3BiTms/preview)
