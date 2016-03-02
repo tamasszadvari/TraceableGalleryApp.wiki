@@ -28,3 +28,5 @@ a Nézetben (View) a grafikus felület kerül megvalósításra, a Nézetmodellb
 
 
 ##Tervezett osztályok
+
+##Képernyőterv drótváz
