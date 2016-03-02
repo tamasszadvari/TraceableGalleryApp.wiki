@@ -35,15 +35,15 @@ Az alkalmazásban a következő funkciók lesznek elérhetőek:
 
 ##Tervezett osztályok
 A következő osztályokra lesz szükség a megvalósításhoz:
-- **App **osztály  
+- **App** osztály  
 Ez az osztály fogja betölteni a kezdő oldalt és a szükséges szolgáltatásokat.
-- **Gallery **osztály  
+- **Gallery** osztály  
 Ez az osztály lesz a felelős a tárolt képek megjelenítéséért. Modell, Nézet és Nézetmodell is szükséges.
     Ellátja a képek listázásának, szűrésének és az egyes képek betöltésének feladatát.
-- **Camera **osztály  
+- **Camera** osztály  
 Ezt az osztály használjuk az eszköz fényképezőjének bekapcsolására és a szolgáltatás használatához. Modell, Nézet és Nézetmodell is szükséges.
     Gondoskodik a képek készítéséről és adatbázisba mentéséről.
-- **DatabaseService **osztály  
+- **DatabaseService** osztály  
 Ez az osztály lesz a felelős az adatbázis és az adatbázis-kapcsolat létrehozásáért és az adatbázis-műveletek végrehajtásáért.
 - 
 
